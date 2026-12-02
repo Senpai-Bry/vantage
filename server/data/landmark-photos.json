@@ -118,5 +118,13 @@
     "license": "CC0",
     "source": "manual",
     "site": "The Historical Marker Database"
+  },
+  "red-bank-graffiti-park": {
+    "url": "/assets/landmarks/red-bank-graffiti-park.jpg",
+    "pageUrl": "https://www.instagram.com/art.of.daniel.green/",
+    "credit": "Daniel Green",
+    "license": "Photo and mural by the artist",
+    "source": "manual",
+    "site": "@art.of.daniel.green on Instagram"
   }
 }
