@@ -94,7 +94,7 @@ const LANDMARKS = [
     ],
   },
 
-  // --- Goose Creek (3 more) -----------------------------------------------
+  // --- Goose Creek (8 more) -----------------------------------------------
   {
     id: "otranto-indigo-vats",
     name: "Otranto Plantation Indigo Vats",
@@ -140,6 +140,83 @@ const LANDMARKS = [
       "Frame the clubhouse entrance.",
       "Capture the oak allée along the drive.",
       "Get a wide shot of a fairway at sunset.",
+    ],
+  },
+  {
+    id: "red-bank-graffiti-park",
+    name: "Red Bank Graffiti Park",
+    city: "Goose Creek",
+    coords: [32.9949, -80.0374], // approximate — across from 101 Red Bank Rd; the park is 104A Red Bank Rd, near US-52
+    description:
+      "One of the few legal graffiti spots in South Carolina — the " +
+      "city opened it in 2021 and the walls get repainted almost " +
+      "every week, so no two visits look the same.",
+    challenges: [
+      "Capture a piece that wasn't there last week.",
+      "Shoot an artist mid-spray (ask first!).",
+      "Find a close-up detail — drips, layers, old paint peeking through.",
+      "Get a wide shot that shows the whole wall at golden hour.",
+    ],
+  },
+  {
+    id: "central-creek-park",
+    name: "Central Creek Park",
+    city: "Goose Creek",
+    coords: [33.0152, -80.0449], // approximate — 147 Old Moncks Corner Rd
+    description:
+      "The city's flagship all-abilities park on Old Moncks Corner " +
+      "Road, with Debra's Playground, the Splash Creek pad, a stage " +
+      "and lawn, and the Casey Pavilion.",
+    challenges: [
+      "Find Annie Mae, the park's painted goose statue.",
+      "Capture the stage lawn during an event or market day.",
+      "Shoot the Casey Pavilion lit up after dark.",
+      "Get an action shot on the pickleball or basketball courts.",
+    ],
+  },
+  {
+    id: "lake-greenview-park",
+    name: "Lake Greenview Park",
+    city: "Goose Creek",
+    coords: [32.99581, -80.02831], // from the park's Google plus code (XXWC+8M)
+    description:
+      "A quiet neighborhood lake off Pandora Drive in Greenview " +
+      "Acres, ringed by a walking trail with a covered picnic area " +
+      "and a dog park.",
+    challenges: [
+      "Catch a reflection on the lake.",
+      "Shoot the trail framed by trees.",
+      "Get wildlife — a heron, turtle, or duck — in frame.",
+      "Capture sunrise or sunset over the water.",
+    ],
+  },
+  {
+    id: "dogwood-park",
+    name: "Dogwood Park",
+    city: "Goose Creek",
+    coords: [32.99927, -80.01471], // from UDisc's location for the park's disc golf course
+    description:
+      "A wooded park on Liberty Hall Road with an 18-hole disc golf " +
+      "course winding through the trees, plus a covered picnic area.",
+    challenges: [
+      "Freeze a disc in mid-flight.",
+      "Frame a disc golf basket in the woods.",
+      "Find light breaking through the trees.",
+    ],
+  },
+  {
+    id: "carnes-crossroads",
+    name: "Carnes Crossroads",
+    city: "Goose Creek",
+    coords: [33.0553, -80.1029], // SC historical marker at Parish Farms Dr & Van Buren Dr (from HMDB)
+    description:
+      "Once a rural crossroads on a 1682 royal land grant, now a fast-" +
+      "growing community with a working farm, lakes, and a brand-new " +
+      "Uptown district. A state historical marker tells its story.",
+    challenges: [
+      "Frame the Carnes Crossroads historical marker.",
+      "Capture old-meets-new — history next to new construction.",
+      "Shoot the farm or one of the community lakes.",
     ],
   },
 
