@@ -14,7 +14,15 @@ try {
 function landmarkPhotoFor(zoneId) {
   const photo = PHOTOS[zoneId];
   if (!photo) return null;
-  return { url: photo.url, pageUrl: photo.pageUrl, credit: photo.credit, license: photo.license };
+  // `site` is where the photo came from — Wikimedia Commons unless the entry
+  // says otherwise (a photo added by hand from somewhere else).
+  return {
+    url: photo.url,
+    pageUrl: photo.pageUrl,
+    credit: photo.credit,
+    license: photo.license,
+    site: photo.site || "Wikimedia Commons",
+  };
 }
 
 module.exports = { landmarkPhotoFor };

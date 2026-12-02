@@ -208,6 +208,13 @@ async function main() {
       console.log(`${label} — already has a photo, skipping`);
       continue;
     }
+    // A photo added by hand (source "manual", e.g. from somewhere other than
+    // Wikimedia) is never replaced or wiped by --all. Name the zone on its own
+    // to look it up again anyway.
+    if (!only && photos[landmark.id]?.source === "manual") {
+      console.log(`${label} — has a hand-picked photo, skipping`);
+      continue;
+    }
     try {
       const photo = await findPhoto(landmark);
       if (photo) {

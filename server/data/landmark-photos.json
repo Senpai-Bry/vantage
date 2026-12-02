@@ -110,5 +110,13 @@
     "credit": "Brian Stansberry",
     "license": "CC BY 3.0",
     "source": "wikipedia"
+  },
+  "carnes-crossroads": {
+    "url": "/assets/landmarks/carnes-crossroads.jpg",
+    "pageUrl": "https://www.hmdb.org/PhotoFullSize.asp?PhotoID=945440",
+    "credit": "Devry Becker Jones",
+    "license": "CC0",
+    "source": "manual",
+    "site": "The Historical Marker Database"
   }
 }

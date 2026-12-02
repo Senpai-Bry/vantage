@@ -220,7 +220,7 @@ function cardPhoto(zone, { credit = true } = {}) {
     // button, so it leaves the credit off (credit: false).
     const creditHTML = credit
       ? `<a class="zone-card-credit" href="${escapeHTML(stock.pageUrl)}" target="_blank" rel="noopener noreferrer"
-           title="Photo: ${escapeHTML(stock.credit)} · ${escapeHTML(stock.license)} · Wikimedia Commons">© ${escapeHTML(stock.credit)}</a>`
+           title="Photo: ${escapeHTML(stock.credit)} · ${escapeHTML(stock.license)} · ${escapeHTML(stock.site || "Wikimedia Commons")}">© ${escapeHTML(stock.credit)}</a>`
       : "";
     return {
       html: `<img class="zone-card-img" src="${escapeHTML(stock.url)}" alt="${escapeHTML(zone.name)}" loading="lazy" />${creditHTML}`,
