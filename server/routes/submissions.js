@@ -15,6 +15,8 @@ const requireAuth = require("../middleware/auth");
 const { checkPosition, describeDistance } = require("../lib/geofence");
 const { upload, cleanPhoto } = require("../lib/uploads");
 const { recordCheckin, activeCheckin, activeCheckins } = require("../lib/checkins");
+const { moderatePhoto } = require("../lib/moderation");
+const { currentChallengePrompt } = require("../lib/challenges");
 
 // A photo's own location tag (read by the browser before upload) can be a
 // little off, because many cameras get their location from the phone over
@@ -43,7 +45,7 @@ const SUBMISSIONS_FOR_ZONE = `
   FROM submissions
   LEFT JOIN votes ON votes.submission_id = submissions.id
   LEFT JOIN users ON users.id = submissions.user_id
-  WHERE submissions.zone_id = ?
+  WHERE submissions.zone_id = ? AND submissions.status = 'approved'
   GROUP BY submissions.id
   ORDER BY vote_count DESC, submissions.created_at ASC
 `;
@@ -177,6 +179,18 @@ async function handleSubmission(req, res, err) {
       return res.status(400).json({ error: cleanErr.message });
     }
 
+    // AI moderation: Claude checks the photo is safe and answers the
+    // challenge before it can enter the vote (see lib/moderation.js).
+    const challenge = currentChallengePrompt(zone.id, zone.current_challenge_index);
+    const check = await moderatePhoto(req.file.path, zone.name, challenge);
+    if (check.verdict === "rejected") {
+      return reject(422, `Photo not accepted: ${check.reason}`);
+    }
+    // "pending" means Claude couldn't be reached right now. The photo is
+    // saved but stays out of the vote until the retry in
+    // lib/moderationQueue.js approves it.
+    const status = check.verdict === "approved" ? "approved" : "pending";
+
     const photoPath = `/uploads/${req.file.filename}`;
     // This runs after the upload finishes, outside Express's own error
     // catching, so a database error here must be caught by hand — otherwise
@@ -185,10 +199,10 @@ async function handleSubmission(req, res, err) {
     try {
       result = db
         .prepare(
-          `INSERT INTO submissions (zone_id, user_id, challenge_index, photo_path, created_at)
-           VALUES (?, ?, ?, ?, ?)`
+          `INSERT INTO submissions (zone_id, user_id, challenge_index, photo_path, created_at, status)
+           VALUES (?, ?, ?, ?, ?, ?)`
         )
-        .run(zone.id, req.user.id, zone.current_challenge_index, photoPath, Date.now());
+        .run(zone.id, req.user.id, zone.current_challenge_index, photoPath, Date.now(), status);
     } catch (dbErr) {
       console.error("Saving a submission failed:", dbErr);
       fs.unlink(req.file.path, () => {});
@@ -205,6 +219,7 @@ async function handleSubmission(req, res, err) {
       challengeIndex: zone.current_challenge_index,
       voteCount: 0,
       votedByMe: false,
+      status,
     });
   }
 }
@@ -215,10 +230,11 @@ async function handleSubmission(req, res, err) {
 router.post("/submissions/:id/vote", requireAuth, voteLimit, (req, res) => {
   const submissionId = req.params.id;
   const submission = db
-    .prepare("SELECT user_id FROM submissions WHERE id = ?")
+    .prepare("SELECT user_id, status FROM submissions WHERE id = ?")
     .get(submissionId);
 
-  if (!submission) {
+  // Photos still waiting on (or failing) moderation can't be voted on.
+  if (!submission || submission.status !== "approved") {
     return res.status(404).json({ error: "No such submission." });
   }
   if (submission.user_id === req.user.id) {

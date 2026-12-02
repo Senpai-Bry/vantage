@@ -35,7 +35,7 @@ const photosByUser = db.prepare(`
   FROM submissions
   JOIN zones ON zones.id = submissions.zone_id
   LEFT JOIN votes ON votes.submission_id = submissions.id
-  WHERE submissions.user_id = ?
+  WHERE submissions.user_id = ? AND submissions.status = 'approved'
   GROUP BY submissions.id
   ORDER BY submissions.created_at DESC
 `);

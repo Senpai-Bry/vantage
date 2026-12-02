@@ -93,6 +93,15 @@ if (!zoneColumns.includes("city")) {
   db.exec("ALTER TABLE zones ADD COLUMN city TEXT");
 }
 
+// Moderation fields on `submissions`: every photo is 'pending' until the AI
+// check approves it. Photos that existed before moderation was added are
+// marked 'approved' by the DEFAULT, so nothing already in the vote vanishes.
+const submissionColumns = db.prepare("PRAGMA table_info(submissions)").all().map((c) => c.name);
+if (!submissionColumns.includes("status")) {
+  db.exec("ALTER TABLE submissions ADD COLUMN status TEXT NOT NULL DEFAULT 'approved'");
+}
+db.exec("CREATE INDEX IF NOT EXISTS submissions_zone_status ON submissions (zone_id, status)");
+
 // Profile fields on `users` (added for player profiles): a profile
 // picture, a short bio, a home city, and what they shoot on. All optional.
 const userColumns = db.prepare("PRAGMA table_info(users)").all().map((c) => c.name);

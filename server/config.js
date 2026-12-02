@@ -30,6 +30,13 @@ const config = {
   // edit at home, and upload later from any device.
   checkinWindowMs: Number(process.env.CHECKIN_HOURS || 48) * 60 * 60 * 1000,
 
+  // AI moderation (server/lib/moderation.js). Every new photo is checked by
+  // Claude before it can enter the vote. With no ANTHROPIC_API_KEY set,
+  // moderation is skipped and photos are approved right away.
+  anthropicApiKey: process.env.ANTHROPIC_API_KEY || "",
+  moderationEnabled: (process.env.MODERATION || "on").toLowerCase() !== "off",
+  moderationModel: process.env.MODERATION_MODEL || "claude-haiku-5-5",
+
   challengeRotationMs:
     Number(process.env.CHALLENGE_ROTATION_HOURS || 72) * 60 * 60 * 1000,
 };

@@ -582,14 +582,19 @@ submitForm.addEventListener("submit", async (event) => {
       formData.append("lng", position.coords.longitude);
     }
 
-    submitStatus.textContent = "Uploading…";
-    await api(`/api/zones/${zoneId}/submissions`, {
+    submitStatus.textContent = "Uploading and checking your photo…";
+    const saved = await api(`/api/zones/${zoneId}/submissions`, {
       method: "POST",
       body: formData,
       auth: true,
     });
     resetSubmitForm();
-    submitStatus.textContent = "Submitted!";
+    // "pending" = the AI check couldn't run just now. The photo is saved and
+    // joins the vote once it's been checked (usually within a few minutes).
+    submitStatus.textContent =
+      saved.status === "pending"
+        ? "Submitted! Your photo is being reviewed and will join the vote shortly."
+        : "Submitted!";
     loadMyCheckins(); // uploading on the spot checks you in
     await loadSubmissions(zoneId);
     await refreshZone(zoneId);

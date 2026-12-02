@@ -23,7 +23,7 @@ const HOT_WINDOW_DAYS = 7;
 // got recently.
 const ZONE_ACTIVITY = `
   SELECT
-    (SELECT COUNT(*) FROM submissions WHERE zone_id = @zoneId) AS submission_count,
+    (SELECT COUNT(*) FROM submissions WHERE zone_id = @zoneId AND status = 'approved') AS submission_count,
     (SELECT COUNT(*) FROM votes
        JOIN submissions ON submissions.id = votes.submission_id
        WHERE submissions.zone_id = @zoneId AND votes.created_at > @since) AS recent_votes
@@ -41,7 +41,7 @@ const LEADING_SUBMISSION = `
   FROM submissions
   LEFT JOIN votes ON votes.submission_id = submissions.id
   LEFT JOIN users ON users.id = submissions.user_id
-  WHERE submissions.zone_id = ?
+  WHERE submissions.zone_id = ? AND submissions.status = 'approved'
   GROUP BY submissions.id
   ORDER BY vote_count DESC, submissions.created_at ASC
   LIMIT 1

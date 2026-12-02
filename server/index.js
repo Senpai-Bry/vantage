@@ -14,6 +14,8 @@ const zonesRouter = require("./routes/zones");
 const submissionsRouter = require("./routes/submissions");
 const leaderboardRouter = require("./routes/leaderboard");
 const usersRouter = require("./routes/users");
+const { moderationEnabled } = require("./lib/moderation");
+const { startModerationQueue } = require("./lib/moderationQueue");
 const app = express();
 
 app.use(cors({ origin: config.clientOrigin }));
@@ -56,4 +58,11 @@ app.get("/u/:username", (req, res) => {
 
 app.listen(config.port, () => {
   console.log(`Vantage server running on port ${config.port}`);
+  console.log(
+    moderationEnabled()
+      ? `AI photo moderation is on (${config.moderationModel}).`
+      : "AI photo moderation is off (no ANTHROPIC_API_KEY set, or MODERATION=off). Photos are approved right away."
+  );
+  // Re-checks any photos that couldn't be moderated at upload time.
+  startModerationQueue();
 });

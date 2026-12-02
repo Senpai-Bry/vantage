@@ -30,6 +30,7 @@ const LEADERS = `
       ) AS rn
     FROM submissions
     LEFT JOIN votes ON votes.submission_id = submissions.id
+    WHERE submissions.status = 'approved'
     GROUP BY submissions.id
   )
 `;
