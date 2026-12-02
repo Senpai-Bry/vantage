@@ -26,14 +26,16 @@ function requireAuth(req, res, next) {
   try {
     payload = jwt.verify(token, config.jwtSecret);
   } catch (err) {
-    return res.status(401).json({ error: "Your session expired — log in again." });
+    // sessionExpired tells the browser to log you out and show the login
+    // window (a plain 401 can also just mean "wrong password").
+    return res.status(401).json({ error: "Your session expired — log in again.", sessionExpired: true });
   }
 
   // A valid token isn't enough on its own: the account has to still exist
   // (it may have been deleted since the token was handed out).
   const user = userExists.get(payload.sub);
   if (!user) {
-    return res.status(401).json({ error: "That account no longer exists. Log in again." });
+    return res.status(401).json({ error: "That account no longer exists. Log in again.", sessionExpired: true });
   }
 
   req.user = { id: payload.sub, username: user.username };

@@ -62,6 +62,13 @@ async function api(path, { method = "GET", body, auth = false } = {}) {
   const data = await response.json().catch(() => ({}));
 
   if (!response.ok) {
+    // The server says your saved login no longer works (it expired after 7
+    // days, or the account is gone). Forget it, so the page stops looking
+    // logged in, and let auth.js show the login window.
+    if (data.sessionExpired && Auth.isLoggedIn()) {
+      Auth.clearSession();
+      document.dispatchEvent(new CustomEvent("vantage:session-expired"));
+    }
     throw new Error(data.error || `Request failed (${response.status})`);
   }
 

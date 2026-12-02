@@ -134,6 +134,16 @@ function closeAuthModal() {
   authModal.classList.add("hidden");
 }
 
+// api.js fires this when the server rejects your saved login. Switch the
+// header to logged-out, let the rest of the page catch up, and open the
+// login window with a note saying why.
+document.addEventListener("vantage:session-expired", () => {
+  renderAuthPanel();
+  announceAuthChanged();
+  openAuthModal("login");
+  authError.textContent = "Your session expired — log in again.";
+});
+
 authOpenLoginBtn.addEventListener("click", () => openAuthModal("login"));
 authOpenSignupBtn.addEventListener("click", () => openAuthModal("signup"));
 authModalClose.addEventListener("click", closeAuthModal);
