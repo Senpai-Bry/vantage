@@ -126,5 +126,138 @@
     "license": "Photo and mural by the artist",
     "source": "manual",
     "site": "@art.of.daniel.green on Instagram"
+  },
+  "white-point-garden": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/White_Point_Gardens_-_panoramio.jpg/960px-White_Point_Gardens_-_panoramio.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:White_Point_Gardens_-_panoramio.jpg",
+    "credit": "RJ Matthews",
+    "license": "CC BY-SA 3.0",
+    "source": "chosen"
+  },
+  "rainbow-row": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Rainbow_Row_Charleston_July_2024_2.jpg/960px-Rainbow_Row_Charleston_July_2024_2.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Rainbow_Row_Charleston_July_2024_2.jpg",
+    "credit": "Thomson200",
+    "license": "CC0",
+    "source": "chosen"
+  },
+  "charleston-waterfront-park": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Charleston-SC-pineapple-fountain.jpg/960px-Charleston-SC-pineapple-fountain.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Charleston-SC-pineapple-fountain.jpg",
+    "credit": "JonathanLamb",
+    "license": "CC BY 3.0",
+    "source": "chosen"
+  },
+  "charleston-city-market": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Market-hall-charleston-sc1.jpg/960px-Market-hall-charleston-sc1.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Market-hall-charleston-sc1.jpg",
+    "credit": "Brian Stansberry",
+    "license": "CC BY 3.0",
+    "source": "chosen"
+  },
+  "four-corners-of-law": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/US_Post_Office_and_Courthouse%2C_French_Quarter%2C_Charleston%2C_SC_%2849452428742%29.jpg/960px-US_Post_Office_and_Courthouse%2C_French_Quarter%2C_Charleston%2C_SC_%2849452428742%29.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:US_Post_Office_and_Courthouse%2C_French_Quarter%2C_Charleston%2C_SC_%2849452428742%29.jpg",
+    "credit": "Warren LeMay",
+    "license": "CC0",
+    "source": "chosen"
+  },
+  "colonial-lake": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Charleston_-_Colonial_Lake_%26_Rutledge_Street.jpg/960px-Charleston_-_Colonial_Lake_%26_Rutledge_Street.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Charleston_-_Colonial_Lake_%26_Rutledge_Street.jpg",
+    "credit": "The Rotograph Co. (vintage postcard)",
+    "license": "Public domain",
+    "source": "chosen"
+  },
+  "college-of-charleston": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Randolph_Hall.jpg/960px-Randolph_Hall.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Randolph_Hall.jpg",
+    "credit": "Mike Ledford",
+    "license": "CC BY-SA 4.0",
+    "source": "chosen"
+  },
+  "marion-square": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/SC_State_Arsenal_Marion_Square_Aug2010_01.jpg/960px-SC_State_Arsenal_Marion_Square_Aug2010_01.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:SC_State_Arsenal_Marion_Square_Aug2010_01.jpg",
+    "credit": "Chris Pruitt",
+    "license": "CC BY-SA 3.0",
+    "source": "chosen"
+  },
+  "aiken-rhett-house": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Aiken-Rhett_House%2C_2022.jpg/960px-Aiken-Rhett_House%2C_2022.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Aiken-Rhett_House%2C_2022.jpg",
+    "credit": "Dr. Blazer",
+    "license": "CC BY-SA 4.0",
+    "source": "chosen"
+  },
+  "south-carolina-aquarium": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/360_Concord.JPG/960px-360_Concord.JPG",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:360_Concord.JPG",
+    "credit": "ProfReader",
+    "license": "CC BY-SA 3.0",
+    "source": "chosen"
+  },
+  "cannon-park": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Cannon_Park.JPG/960px-Cannon_Park.JPG",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Cannon_Park.JPG",
+    "credit": "ProfReader",
+    "license": "CC BY-SA 3.0",
+    "source": "chosen"
+  },
+  "brittlebank-park": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Brittlebank_Park.jpg/960px-Brittlebank_Park.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Brittlebank_Park.jpg",
+    "credit": "ProfReader",
+    "license": "CC BY-SA 4.0",
+    "source": "chosen"
+  },
+  "riley-park": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/RileyPark2018.jpg/960px-RileyPark2018.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:RileyPark2018.jpg",
+    "credit": "Kithira",
+    "license": "CC BY-SA 4.0",
+    "source": "chosen"
+  },
+  "the-citadel": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Thomas_Padgett_Barracks.jpg/960px-Thomas_Padgett_Barracks.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Thomas_Padgett_Barracks.jpg",
+    "credit": "ProfReader",
+    "license": "CC0",
+    "source": "chosen"
+  },
+  "hampton-park": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Concession_stand_at_Hampton_Park.jpg/960px-Concession_stand_at_Hampton_Park.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Concession_stand_at_Hampton_Park.jpg",
+    "credit": "ProfReader",
+    "license": "CC BY-SA 3.0",
+    "source": "chosen"
+  },
+  "hutchinson-square": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Townhall_of_Summerville%2C_South_Carolina%2C_U.S.A.jpg/960px-Townhall_of_Summerville%2C_South_Carolina%2C_U.S.A.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Townhall_of_Summerville%2C_South_Carolina%2C_U.S.A.jpg",
+    "credit": "Thunder60447",
+    "license": "CC BY 4.0",
+    "source": "chosen"
+  },
+  "exchange-park": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/SC_Coastal_Fair_aerial_-_panoramio.jpg/960px-SC_Coastal_Fair_aerial_-_panoramio.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:SC_Coastal_Fair_aerial_-_panoramio.jpg",
+    "credit": "Mark Cowell",
+    "license": "CC BY 3.0",
+    "source": "chosen"
+  },
+  "charleston-southern-university": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Charleston_Southern.jpg/960px-Charleston_Southern.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Charleston_Southern.jpg",
+    "credit": "DCAllStar",
+    "license": "CC0",
+    "source": "chosen"
+  },
+  "cypress-gardens": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Moncks_Corner_-_Cypress_Gardens_06.jpg/960px-Moncks_Corner_-_Cypress_Gardens_06.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Moncks_Corner_-_Cypress_Gardens_06.jpg",
+    "credit": "P. Hughes",
+    "license": "CC BY-SA 4.0",
+    "source": "chosen"
   }
 }

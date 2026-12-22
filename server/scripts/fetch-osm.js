@@ -64,6 +64,21 @@ function query([lat, lng]) {
 
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
+// Is this really a street map? When the map server is having trouble it can
+// answer "OK" but send an error page, or a map that was cut short (it says
+// so in a "remark"). Returns what's wrong, or null if the map is good.
+function mapProblem(text) {
+  let osm;
+  try {
+    osm = JSON.parse(text);
+  } catch (_) {
+    return "got an error page instead of a map";
+  }
+  if (/error/i.test(osm.remark || "")) return "the map was cut short";
+  if (!osm.elements || osm.elements.length === 0) return "the map came back empty";
+  return null;
+}
+
 async function download(coords) {
   const body = "data=" + encodeURIComponent(query(coords));
   let lastError;
@@ -79,8 +94,14 @@ async function download(coords) {
         body,
         signal: AbortSignal.timeout(120000),
       });
-      if (response.ok) return await response.text();
-      lastError = new Error(`Overpass said ${response.status}`);
+      if (response.ok) {
+        const text = await response.text();
+        const problem = mapProblem(text);
+        if (!problem) return text;
+        lastError = new Error(problem);
+      } else {
+        lastError = new Error(`Overpass said ${response.status}`);
+      }
     } catch (err) {
       lastError = err;
     }
@@ -106,7 +127,8 @@ async function main() {
   for (const [i, landmark] of targets.entries()) {
     const label = `[${i + 1}/${targets.length}] ${landmark.name}`;
     const file = path.join(CACHE_DIR, `${landmark.id}.json`);
-    if (!only && !refreshAll && fs.existsSync(file)) {
+    // Skip zones we already have, unless the saved file is a bad download.
+    if (!only && !refreshAll && fs.existsSync(file) && !mapProblem(fs.readFileSync(file, "utf8"))) {
       console.log(`${label} — already downloaded, skipping`);
       continue;
     }
@@ -129,7 +151,11 @@ async function main() {
   );
 }
 
-main().catch((err) => {
-  console.error(err);
-  process.exit(1);
-});
+if (require.main === module) {
+  main().catch((err) => {
+    console.error(err);
+    process.exit(1);
+  });
+}
+
+module.exports = { mapProblem };

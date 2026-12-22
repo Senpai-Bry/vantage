@@ -60,6 +60,14 @@ const FEED_FILTERS = {
     sort: (a, b) => b.recentVotes - a.recentVotes,
     empty: "Nothing's heating up yet. Zones getting votes this week show up here.",
   },
+  // A teaser: this section isn't built yet, so it never shows any zones.
+  // When it's ready, take out `soon` and give `keep` a real rule.
+  sports: {
+    label: "Sports",
+    keep: () => false,
+    soon: true,
+    empty: "Sports turf is coming soon. Game days, big plays and hometown crowds. Get your lens ready.",
+  },
 };
 
 function cityFilterKey(city) {
@@ -88,7 +96,7 @@ function renderChips(zoneList) {
     .map((key) => {
       const active = key === feedFilter;
       const icon = key === "near" ? NEAR_ICON : key === "hot" ? HOT_ICON : "";
-      return `<button type="button" class="chip${active ? " chip--active" : ""}" data-filter="${escapeHTML(key)}" aria-pressed="${active}">${icon}${escapeHTML(filterFor(key).label)}</button>`;
+      return `<button type="button" class="chip${active ? " chip--active" : ""}" data-filter="${escapeHTML(key)}" aria-pressed="${active}">${icon}${escapeHTML(filterFor(key).label)}${filterFor(key).soon ? '<span class="chip-soon">Soon</span>' : ""}</button>`;
     })
     .join("");
 
@@ -303,7 +311,9 @@ function renderFeed() {
   }
   if (feedFilter === "near" && !myPosition) shown = [];
 
-  feedCount.textContent = `${shown.length} ${shown.length === 1 ? "zone" : "zones"}`;
+  feedCount.textContent = filter.soon
+    ? "Coming soon"
+    : `${shown.length} ${shown.length === 1 ? "zone" : "zones"}`;
 
   if (shown.length === 0) {
     const waiting = feedFilter === "near" && feedStatus.textContent === "Finding you…";

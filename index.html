@@ -62,6 +62,7 @@
           <p id="auth-username-display" class="account-menu-name"></p>
           <a id="account-profile-link" class="account-menu-item" href="/" data-profile-link="">My profile</a>
           <button id="account-edit-profile" class="account-menu-item" type="button">Edit profile</button>
+          <button class="account-menu-item" type="button" data-open-about>About Vantage</button>
           <button id="auth-logout-btn" class="account-menu-item account-menu-item--divided" type="button">Log out</button>
         </div>
       </div>
@@ -76,7 +77,10 @@
       <div class="feed-head">
         <div class="feed-title-row">
           <h2 id="feed-title" class="display-title">Explore turf</h2>
-          <span id="feed-count" class="mono-label mono-label--dim"></span>
+          <div class="feed-title-side">
+            <span id="feed-count" class="mono-label mono-label--dim"></span>
+            <button class="link-btn" type="button" data-open-about>About</button>
+          </div>
         </div>
         <!-- Filter chips. feed.js fills these in, including one per city. -->
         <div class="chips-scroller">
@@ -89,6 +93,11 @@
           </button>
         </div>
       </div>
+      <!-- Teaser only: there's no prize system yet. -->
+      <p class="prize-teaser">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12v9H4v-9"/><path d="M2 7h20v5H2z"/><path d="M12 21V7"/><path d="M12 7H7.5a2.5 2.5 0 1 1 0-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 1 0 0-5C13 2 12 7 12 7z"/></svg>
+        <span><strong>Prizes coming soon.</strong> Start claiming turf now.</span>
+      </p>
       <p id="feed-status" class="feed-status" role="status"></p>
       <ul id="feed-list" class="card-grid"></ul>
     </section>
@@ -213,6 +222,10 @@
       <h2 id="leaderboard-title" class="display-title">Leaderboard</h2>
       <p class="mono-label mono-label--dim">10 pts / zone · 1 pt / vote</p>
     </div>
+    <p class="prize-teaser prize-teaser--panel">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12v9H4v-9"/><path d="M2 7h20v5H2z"/><path d="M12 21V7"/><path d="M12 7H7.5a2.5 2.5 0 1 1 0-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 1 0 0-5C13 2 12 7 12 7z"/></svg>
+      <span><strong>Prizes coming soon</strong> for top players.</span>
+    </p>
     <ol id="leaderboard-list"></ol>
   </aside>
 
@@ -242,6 +255,33 @@
         <span id="auth-switch-text">New to Vantage?</span>
         <button id="auth-switch-btn" class="link-btn" type="button">Sign up</button>
       </p>
+    </div>
+  </div>
+
+  <!-- About the creator. Any button with data-open-about opens it, and so
+       does the link vantageturf.com/#about (handy for sharing). -->
+  <div id="about-modal" class="modal-backdrop hidden">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="about-modal-title">
+      <button id="about-modal-close" class="close-btn" type="button" aria-label="Close">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      </button>
+      <div class="about-head">
+        <img class="about-photo" src="/assets/about/bryan-hurst.jpg" width="88" height="88" alt="Bryan Hurst" />
+        <div>
+          <p class="mono-label">Creator of Vantage</p>
+          <h2 id="about-modal-title" class="display-title">Bryan Hurst</h2>
+        </div>
+      </div>
+      <div class="about-text">
+        <p>I'm a self-taught developer from Goose Creek, SC. Before I wrote code, I battled as a dancer, toured as a performer, and spent 13 years working on diesel trucks.</p>
+        <p>Vantage brings the battle mindset to photography. Pick a spot, take your best shot, and hold your turf until someone beats it. In the game, I'm Senpai_Bry.</p>
+      </div>
+      <ul class="about-links">
+        <li><a href="https://github.com/Senpai-Bry" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/bryan-hurst86" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="mailto:bryan.hurst@proton.me">Email me</a></li>
+      </ul>
+      <p class="about-note">Spotted a problem with a zone or a photo? Email me and I'll take a look.</p>
     </div>
   </div>
 
@@ -324,5 +364,6 @@
   <script src="/js/feed.js"></script>
   <script src="/js/leaderboard.js"></script>
   <script src="/js/profile.js"></script>
+  <script src="/js/about.js"></script>
 </body>
 </html>

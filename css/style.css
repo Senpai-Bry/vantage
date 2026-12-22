@@ -527,6 +527,18 @@ button {
   gap: 12px;
 }
 
+/* The zone count and the About link, side by side. */
+.feed-title-side {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  white-space: nowrap;
+}
+
+.feed-title-side .link-btn {
+  font-size: 13px;
+}
+
 /* Filter chips: one row that scrolls sideways if it doesn't fit. The
    scroller around it adds faded edges and arrow buttons on whichever side
    has more chips hidden (feed.js toggles the --more-left/right classes). */
@@ -649,6 +661,98 @@ button {
 
 .chip--active svg {
   color: var(--accent-bright);
+}
+
+/* About the creator window (the words are in index.html). */
+.about-head {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 8px;
+  padding-right: 40px; /* room for the close button */
+}
+
+.about-head p,
+.about-head h2 {
+  margin: 0;
+}
+
+.about-photo {
+  flex-shrink: 0;
+  width: 88px;
+  height: 88px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.about-text p {
+  margin: 0 0 12px;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.about-links {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 4px 0 0;
+  padding: 0;
+}
+
+.about-links a {
+  display: block;
+  padding: 10px 16px;
+  border: 1px solid var(--border-strong);
+  border-radius: 999px;
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.about-links a:hover {
+  border-color: var(--text);
+}
+
+.about-note {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--text-dim);
+}
+
+/* "Soon" tag on a filter chip whose section isn't built yet. */
+.chip-soon {
+  padding: 2px 6px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  text-transform: uppercase;
+}
+
+/* The "Prizes coming soon" strip (top of the feed, and the leaderboard). */
+.prize-teaser {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 16px 32px 0;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: var(--accent-soft);
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.prize-teaser svg {
+  flex-shrink: 0;
+  color: var(--accent);
+}
+
+.prize-teaser--panel {
+  margin: 0;
 }
 
 .feed-status {
@@ -1946,6 +2050,14 @@ button {
 
   .chips {
     padding: 2px 16px;
+  }
+
+  .prize-teaser {
+    margin: 14px 16px 0;
+  }
+
+  .prize-teaser--panel {
+    margin: 0;
   }
 
   .feed-status {

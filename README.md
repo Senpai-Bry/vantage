@@ -10,7 +10,8 @@ a better shot.
 
 Built by Bryan Hurst ([Senpai-Bry](https://github.com/Senpai-Bry)) as a
 full-stack portfolio project. The first version covers 22 landmarks across
-Goose Creek, North Charleston, Summerville and Daniel Island, South Carolina.
+Goose Creek, North Charleston, Summerville, Daniel Island and downtown
+Charleston, South Carolina.
 
 ## Features
 
@@ -102,7 +103,7 @@ vantage/
     ├── config.js           reads settings from .env
     ├── db/index.js         creates the SQLite tables and loads the zones
     ├── data/
-    │   ├── landmarks.js    the 22 zones and their challenge prompts
+    │   ├── landmarks.js    the zones and their challenge prompts
     │   ├── boundaries.json generated turf borders
     │   └── landmark-photos.json  credited Wikimedia cover photos
     ├── lib/                challenges, check-ins, geofence, scores, uploads, photos

@@ -445,6 +445,595 @@ const LANDMARKS = [
       "Get a wide shot of the walking trails.",
     ],
   },
+
+  // --- Downtown Charleston (15, added Dec 2026; coordinates from OpenStreetMap unless noted) ---
+  {
+    id: "white-point-garden",
+    name: "White Point Garden",
+    city: "Charleston",
+    photo: "File:White Point Gardens - panoramio.jpg",
+    coords: [32.76981, -79.93035],
+    description:
+      "The oak-shaded park at the very tip of the peninsula, better " +
+      "known as the Battery, lined with old cannons and looking out " +
+      "over Charleston Harbor.",
+    challenges: [
+      "Frame the harbor through the live oaks.",
+      "Get one of the old cannons in the foreground.",
+      "Shoot the bandstand with the oaks around it.",
+    ],
+  },
+  {
+    id: "rainbow-row",
+    name: "Rainbow Row",
+    city: "Charleston",
+    photo: "File:Rainbow Row Charleston July 2024 2.jpg",
+    coords: [32.7757, -79.9272], // approximate: middle of 79-107 East Bay St
+    description:
+      "The famous run of pastel Georgian row houses on East Bay Street." +
+      " People live here, so shoot from the public sidewalk.",
+    challenges: [
+      "Fit at least four house colors in one frame.",
+      "Find a detail: a door, a shutter, a window box.",
+      "Shoot the row in early morning or evening light.",
+    ],
+  },
+  {
+    id: "charleston-waterfront-park",
+    name: "Joe Riley Waterfront Park",
+    city: "Charleston",
+    photo: "File:Charleston-SC-pineapple-fountain.jpg",
+    coords: [32.7774, -79.92522],
+    description:
+      "Harborfront park on Concord Street with a long palmetto-lined " +
+      "walk, a pier, and the Pineapple Fountain.",
+    challenges: [
+      "Frame the Pineapple Fountain.",
+      "Capture the harbor from the pier.",
+      "Use the rows of trees as leading lines.",
+    ],
+  },
+  {
+    id: "charleston-city-market",
+    name: "Charleston City Market",
+    city: "Charleston",
+    photo: "File:Market-hall-charleston-sc1.jpg",
+    coords: [32.7803, -79.9314], // Market Hall, from the National Register
+    description:
+      "The historic Market Hall on Meeting Street and the long brick " +
+      "sheds behind it, where sweetgrass basket makers and other " +
+      "vendors sell their work.",
+    challenges: [
+      "Shoot Market Hall from across Meeting Street.",
+      "Capture the long view down one of the sheds.",
+      "Close-up of a sweetgrass basket (ask the maker first).",
+    ],
+  },
+  {
+    id: "four-corners-of-law",
+    name: "Four Corners of Law",
+    city: "Charleston",
+    photo: "File:US Post Office and Courthouse, French Quarter, Charleston, SC (49452428742).jpg",
+    coords: [32.7761, -79.9308], // St. Michael's Church, from the National Register
+    description:
+      "Broad and Meeting, where St. Michael's Church, City Hall, the " +
+      "county courthouse and the federal courthouse and post office " +
+      "each hold a corner.",
+    challenges: [
+      "Get two of the four corners in one frame.",
+      "Shoot St. Michael's steeple against the sky.",
+      "Capture the intersection after dark.",
+    ],
+  },
+  {
+    id: "colonial-lake",
+    name: "Colonial Lake",
+    city: "Charleston",
+    photo: "File:Charleston - Colonial Lake & Rutledge Street.jpg",
+    coords: [32.77656, -79.94099],
+    description:
+      "A walled tidal lake in Harleston Village with a wide walking " +
+      "path all the way around it.",
+    challenges: [
+      "Catch the houses reflected in the water.",
+      "Shoot a wide view across the whole lake.",
+      "Capture golden hour from the walking path.",
+    ],
+  },
+  {
+    id: "college-of-charleston",
+    name: "College of Charleston",
+    city: "Charleston",
+    photo: "File:Randolph Hall.jpg",
+    coords: [32.7844, -79.9375], // from the National Register
+    description:
+      "The historic heart of campus: Randolph Hall and the Cistern " +
+      "Yard, under huge moss-draped oaks.",
+    challenges: [
+      "Frame Randolph Hall through the oaks.",
+      "Capture the Spanish moss up close.",
+      "Find a brick path or gate that leads the eye in.",
+    ],
+  },
+  {
+    id: "marion-square",
+    name: "Marion Square",
+    city: "Charleston",
+    photo: "File:SC State Arsenal Marion Square Aug2010 01.jpg",
+    coords: [32.78683, -79.93567],
+    description:
+      "Downtown's big open green between King and Meeting, with the " +
+      "castle-like old Citadel building along one side.",
+    challenges: [
+      "Shoot the old Citadel building across the lawn.",
+      "Capture the square on a market day.",
+      "Find a church steeple rising over the park.",
+    ],
+  },
+  {
+    id: "aiken-rhett-house",
+    name: "Aiken-Rhett House",
+    city: "Charleston",
+    photo: "File:Aiken-Rhett House, 2022.jpg",
+    coords: [32.7914, -79.935], // from the National Register
+    description:
+      "A preserved-as-found 1820s house museum on Elizabeth Street. Its" +
+      " surviving quarters tell the story of the enslaved people who " +
+      "lived and worked here.",
+    challenges: [
+      "Capture the house from the street.",
+      "Find a texture: peeling paint, worn brick, old iron.",
+      "Frame the house through its fence or trees.",
+    ],
+  },
+  {
+    id: "south-carolina-aquarium",
+    name: "South Carolina Aquarium",
+    city: "Charleston",
+    photo: "File:360 Concord.JPG",
+    coords: [32.79107, -79.92548],
+    description:
+      "The aquarium on the Cooper River waterfront, with harbor views " +
+      "from the plaza outside.",
+    challenges: [
+      "Shoot the building from the waterfront.",
+      "Capture a boat passing on the Cooper River.",
+      "Get the Ravenel Bridge in the background.",
+    ],
+  },
+  {
+    id: "cannon-park",
+    name: "Cannon Park",
+    city: "Charleston",
+    photo: "File:Cannon Park.JPG",
+    coords: [32.78287, -79.94416],
+    description:
+      "A quiet park where four tall columns are all that's left of the " +
+      "old Charleston Museum building.",
+    challenges: [
+      "Frame all four columns.",
+      "Shoot straight up from the base of a column.",
+      "Use a column's shadow in the shot.",
+    ],
+  },
+  {
+    id: "brittlebank-park",
+    name: "Brittlebank Park",
+    city: "Charleston",
+    photo: "File:Brittlebank Park.jpg",
+    coords: [32.78802, -79.96057],
+    description:
+      "A riverside park on Lockwood Drive with a pier and wide-open " +
+      "sunsets over the Ashley River marsh.",
+    challenges: [
+      "Capture sunset over the Ashley.",
+      "Shoot the marsh grass at low tide.",
+      "Use the pier as a leading line.",
+    ],
+  },
+  {
+    id: "riley-park",
+    name: "Joseph P. Riley Jr. Park",
+    city: "Charleston",
+    photo: "File:RileyPark2018.jpg",
+    coords: [32.79066, -79.96093],
+    description:
+      "\"The Joe\": home of the Charleston RiverDogs, right beside the " +
+      "Ashley River.",
+    challenges: [
+      "Shoot the main entrance.",
+      "Capture the ballpark lights on a game night.",
+      "Tell a baseball story without showing the field.",
+    ],
+  },
+  {
+    id: "the-citadel",
+    name: "The Citadel",
+    city: "Charleston",
+    photo: "File:Thomas Padgett Barracks.jpg",
+    coords: [32.7964, -79.96118],
+    description:
+      "The military college's white, castle-like campus around " +
+      "Summerall Field. Check for visitor rules before you walk on.",
+    challenges: [
+      "Frame Padgett-Thomas Barracks and its tower.",
+      "Capture a wide view across Summerall Field.",
+      "Find a repeating pattern in the arches.",
+    ],
+  },
+  {
+    id: "hampton-park",
+    name: "Hampton Park",
+    city: "Charleston",
+    photo: "File:Concession stand at Hampton Park.jpg",
+    coords: [32.79949, -79.95641],
+    description:
+      "A big garden park beside The Citadel, with flower beds, old oaks" +
+      " and a pond.",
+    challenges: [
+      "Fill the frame with flowers.",
+      "Capture a reflection in the pond.",
+      "Shoot the gazebo framed by trees.",
+    ],
+  },
+
+  // --- Summerville (15, added Dec 2026; coordinates from OpenStreetMap unless noted) ---
+  {
+    id: "hutchinson-square",
+    name: "Hutchinson Square",
+    city: "Summerville",
+    photo: "File:Townhall of Summerville, South Carolina, U.S.A.jpg",
+    coords: [33.01961, -80.17556],
+    description:
+      "Summerville's town square on Main Street, next to Town Hall and " +
+      "a short walk from the World's Largest Sweet Tea.",
+    challenges: [
+      "Shoot Town Hall from the square.",
+      "Get the giant sweet tea jar in frame.",
+      "Capture the square lit up after dark.",
+    ],
+  },
+  {
+    id: "doty-park",
+    name: "Doty Park",
+    city: "Summerville",
+    coords: [33.02734, -80.17696],
+    description:
+      "A recently renovated town park on North Laurel Street with " +
+      "tennis courts and the Depot building.",
+    challenges: [
+      "Frame the Depot building.",
+      "Use the court lines to make a graphic shot.",
+      "Shoot the park's trees in low evening light.",
+    ],
+  },
+  {
+    id: "gahagan-park",
+    name: "Gahagan Park",
+    city: "Summerville",
+    coords: [33.00985, -80.16613],
+    description:
+      "The town's big sports park on West Boundary Street, with ball " +
+      "fields and a wooden castle-style playground.",
+    challenges: [
+      "Capture the ball field lights at dusk.",
+      "Shoot the wooden towers from a low angle.",
+      "Get a wide shot of an empty field.",
+    ],
+  },
+  {
+    id: "summerville-memorial-stadium",
+    name: "Memorial Stadium",
+    city: "Summerville",
+    coords: [33.01016, -80.18107],
+    description:
+      "John McKissick Field, home of Summerville Green Wave football and " +
+      "named for the town's legendary coach. Shoot from outside unless " +
+      "it's a game night.",
+    challenges: [
+      "Capture the stadium lights on a Friday night.",
+      "Frame the stadium sign or entrance.",
+      "Find a detail that says football town.",
+    ],
+  },
+  {
+    id: "sawmill-branch-trail",
+    name: "Sawmill Branch Trail",
+    city: "Summerville",
+    coords: [32.99901, -80.18847],
+    description:
+      "A paved walking and biking trail that follows Sawmill Branch " +
+      "through the middle of Summerville.",
+    challenges: [
+      "Use the trail as a leading line.",
+      "Capture light coming through the trees.",
+      "Find wildlife along the water.",
+    ],
+  },
+  {
+    id: "huger-park",
+    name: "Huger Park",
+    city: "Summerville",
+    coords: [33.0236, -80.18478], // 615 W Richardson Ave
+    description:
+      "A small neighborhood park on West Richardson Avenue, in one of " +
+      "the prettiest old parts of town.",
+    challenges: [
+      "Shoot the pines from the ground up.",
+      "Frame the picnic shelter through the trees.",
+      "Capture West Richardson Avenue's tree cover.",
+    ],
+  },
+  {
+    id: "pine-trace-park",
+    name: "Pine Trace Park",
+    city: "Summerville",
+    coords: [32.98163, -80.1593], // park office, 303 Chandler Creek Rd
+    description:
+      "Dorchester County's 300-acre nature park, opened in 2025, with " +
+      "trails, fishing and disc golf. Small entry fee.",
+    challenges: [
+      "Freeze a disc in mid-flight.",
+      "Capture the pines in early light.",
+      "Shoot a reflection on the water.",
+    ],
+  },
+  {
+    id: "ashley-river-park",
+    name: "Ashley River Park",
+    city: "Summerville",
+    coords: [32.95773, -80.19659],
+    description:
+      "A county park off Bacons Bridge Road with a riverside trail, " +
+      "fishing pond and kayak launch. Small entry fee.",
+    challenges: [
+      "Capture the Ashley River through the trees.",
+      "Shoot a reflection on the fishing pond.",
+      "Frame a kayak on the water.",
+    ],
+  },
+  {
+    id: "ashley-river-preserve",
+    name: "Ashley River Preserve & Jessen Landing",
+    city: "Summerville",
+    coords: [32.9476, -80.16485], // the boat ramp
+    description:
+      "A brand-new preserve that opened in November 2026, beside the " +
+      "public boat landing at the end of Ladson Road.",
+    challenges: [
+      "Shoot the river from the boardwalk or pier.",
+      "Capture a boat heading out.",
+      "Get the marsh at sunrise or sunset.",
+    ],
+  },
+  {
+    id: "brown-family-park",
+    name: "Brown Family Park",
+    city: "Summerville",
+    coords: [33.04274, -80.14418],
+    description:
+      "A Nexton-area park built around the Grayson Rosenberg Memorial " +
+      "Amphitheater.",
+    challenges: [
+      "Frame the amphitheater stage.",
+      "Capture a crowd on an event night.",
+      "Find strong lines in the amphitheater's shape.",
+    ],
+  },
+  {
+    id: "brighton-park",
+    name: "Brighton Park",
+    city: "Summerville",
+    coords: [33.05848, -80.14856],
+    description:
+      "The village green in Nexton's Brighton Park neighborhood, ringed" +
+      " by front porches.",
+    challenges: [
+      "Shoot across the green at golden hour.",
+      "Capture a front-porch street scene.",
+      "Find a detail that says new Summerville.",
+    ],
+  },
+  {
+    id: "nexton-square",
+    name: "Nexton Square",
+    city: "Summerville",
+    coords: [33.04116, -80.14126],
+    description:
+      "An open-air shopping and dining square with a central plaza.",
+    challenges: [
+      "Capture the plaza lights after dark.",
+      "Find a reflection in a storefront window.",
+      "Shoot the square from a low angle.",
+    ],
+  },
+  {
+    id: "summers-corner",
+    name: "Summers Corner",
+    city: "Summerville",
+    coords: [32.95233, -80.26486],
+    description:
+      "A growing garden-style community southwest of town, centered " +
+      "here on its performing arts center.",
+    challenges: [
+      "Frame the performing arts center.",
+      "Capture one of the community's gardens.",
+      "Shoot new streets against old forest.",
+    ],
+  },
+  {
+    id: "exchange-park",
+    name: "Exchange Park Fairgrounds",
+    city: "Summerville",
+    photo: "File:SC Coastal Fair aerial - panoramio.jpg",
+    coords: [32.99736, -80.10692],
+    description:
+      "The Ladson fairgrounds, home of the Coastal Carolina Fair every " +
+      "fall.",
+    challenges: [
+      "Capture the fair rides lit up at night.",
+      "Shoot the empty grounds in the off-season.",
+      "Find a splash of color.",
+    ],
+  },
+  {
+    id: "legend-oaks-golf-club",
+    name: "Legend Oaks Golf Club",
+    city: "Summerville",
+    coords: [32.94755, -80.24223],
+    description:
+      "A golf course southwest of town, set among old live oaks. Stay " +
+      "off the course unless you're playing.",
+    challenges: [
+      "Frame one of the old live oaks.",
+      "Capture the clubhouse at golden hour.",
+      "Get a fairway view from the public side.",
+    ],
+  },
+
+  // --- Goose Creek area (10, added Dec 2026; coordinates from OpenStreetMap unless noted) ---
+  {
+    id: "etling-park",
+    name: "Etling Park",
+    city: "Goose Creek",
+    coords: [32.9947, -80.043],
+    description:
+      "A small city park at Ellen Drive and Iris Street, tucked into a " +
+      "neighborhood near the graffiti park.",
+    challenges: [
+      "Turn the playground into pure shape and color.",
+      "Capture long evening shadows.",
+      "Shoot the park from ground level.",
+    ],
+  },
+  {
+    id: "fairfax-park",
+    name: "Fairfax Park",
+    city: "Goose Creek",
+    coords: [33.03006, -80.05902],
+    description:
+      "A city park with picnic space at St. James Avenue and Fairfax " +
+      "Boulevard.",
+    challenges: [
+      "Frame the picnic area through the trees.",
+      "Capture traffic light trails on St. James Avenue.",
+      "Find a detail most people walk past.",
+    ],
+  },
+  {
+    id: "forest-lawn-park",
+    name: "Forest Lawn Park",
+    city: "Goose Creek",
+    coords: [32.98272, -80.02585],
+    description:
+      "A neighborhood park at 181 Giles Drive, between St. James Church" +
+      " and Lake Greenview.",
+    challenges: [
+      "Shoot the tree canopy from below.",
+      "Capture the park in early morning light.",
+      "Find symmetry somewhere in the park.",
+    ],
+  },
+  {
+    id: "felkel-field",
+    name: "Felkel Field Sports Complex",
+    city: "Goose Creek",
+    coords: [33.0128, -80.02764],
+    description:
+      "Goose Creek's baseball and softball complex on Lucy Drive. The " +
+      "fields are for teams only, so shoot from outside the fence.",
+    challenges: [
+      "Shoot a field through the chain-link fence.",
+      "Capture the ball field lights at dusk.",
+      "Tell a baseball story with one object.",
+    ],
+  },
+  {
+    id: "foster-creek-park",
+    name: "Foster Creek Park",
+    city: "Goose Creek",
+    coords: [32.97075, -80.03053],
+    description:
+      "A city park on Foster Creek Road with soccer fields, a " +
+      "playground and picnic tables.",
+    challenges: [
+      "Frame a soccer goal at sunset.",
+      "Use the field lines as leading lines.",
+      "Capture the park right after rain.",
+    ],
+  },
+  {
+    id: "goose-creek-library",
+    name: "Goose Creek Library",
+    city: "Goose Creek",
+    coords: [33.02021, -80.04349],
+    description:
+      "The Berkeley County Library's Goose Creek branch, on Old Moncks " +
+      "Corner Road.",
+    challenges: [
+      "Frame the front entrance.",
+      "Shoot a book with the library behind it.",
+      "Capture the building at blue hour.",
+    ],
+  },
+  {
+    id: "wannamaker-county-park",
+    name: "Wannamaker County Park",
+    city: "Goose Creek",
+    coords: [32.97842, -80.0533],
+    description:
+      "A huge county park on the Goose Creek and North Charleston line," +
+      " with wooded trails and wetlands. Small entry fee.",
+    challenges: [
+      "Capture a trail disappearing into the woods.",
+      "Find a reflection in the wetlands.",
+      "Get wildlife in frame, from a safe distance.",
+    ],
+  },
+  {
+    id: "charleston-southern-university",
+    name: "Charleston Southern University",
+    city: "Goose Creek",
+    photo: "File:Charleston Southern.jpg",
+    coords: [32.98264, -80.0711],
+    description:
+      "The Buccaneers' campus just outside Goose Creek, known for its " +
+      "reflection pond and chapel spire.",
+    challenges: [
+      "Catch the chapel reflected in the pond.",
+      "Frame the spire through the trees.",
+      "Capture Buccaneer pride somewhere on campus.",
+    ],
+  },
+  {
+    id: "cypress-gardens",
+    name: "Cypress Gardens",
+    city: "Goose Creek",
+    photo: "File:Moncks Corner - Cypress Gardens 06.jpg",
+    coords: [33.04767, -79.94897],
+    description:
+      "A blackwater cypress swamp with boat rides and garden trails, " +
+      "northeast of town. Entry fee, and last entry is at 4 PM.",
+    challenges: [
+      "Capture cypress trees mirrored in black water.",
+      "Shoot from inside a boat.",
+      "Find wildlife, and keep your distance from gators.",
+    ],
+  },
+  {
+    id: "hanahan-amphitheater",
+    name: "Hanahan Amphitheater",
+    city: "Goose Creek",
+    coords: [32.93319, -80.02519],
+    description:
+      "A lakeside stage and park in Hanahan with a walking trail and a " +
+      "wide view of the Goose Creek Reservoir.",
+    challenges: [
+      "Shoot the reservoir at sunset.",
+      "Frame the stage from the top of the lawn.",
+      "Capture the walking trail along the water.",
+    ],
+  },
 ];
 
 module.exports = LANDMARKS;

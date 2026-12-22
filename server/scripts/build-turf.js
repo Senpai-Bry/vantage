@@ -451,8 +451,10 @@ function main() {
     process.exit(1);
   }
 
+  // Start from the borders we already have, so a zone whose street map
+  // failed to download keeps its old border instead of losing it.
   let boundaries = {};
-  if (only && fs.existsSync(OUTPUT_FILE)) {
+  if (fs.existsSync(OUTPUT_FILE)) {
     boundaries = JSON.parse(fs.readFileSync(OUTPUT_FILE, "utf8"));
   }
 
