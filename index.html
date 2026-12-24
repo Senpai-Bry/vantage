@@ -28,7 +28,8 @@
 <body>
 
   <header id="app-header">
-    <div class="brand">
+    <!-- The logo is a home button (js/home.js), like on most sites. -->
+    <a class="brand" href="/" data-home aria-label="Vantage home">
       <!-- The logo: a lens inside viewfinder crop marks. -->
       <svg class="brand-logo" width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
         <path d="M3 11V3h8" /><path d="M21 3h8v8" /><path d="M29 21v8h-8" /><path d="M11 29H3v-8" />
@@ -37,9 +38,15 @@
       <h1 class="brand-wordmark">Vantage</h1>
       <span class="brand-divider" aria-hidden="true"></span>
       <p class="brand-tagline">Claim your city. One photo at a time.</p>
-    </div>
+    </a>
 
     <div class="header-actions">
+      <!-- Small screens hide these two (no room): the logo goes home, and the
+           creator card and account menu open About. -->
+      <div class="header-links">
+        <a class="text-btn" href="/" data-home>Home</a>
+        <button class="text-btn" type="button" data-open-about>About</button>
+      </div>
       <button id="leaderboard-btn" class="pill-btn" type="button" aria-label="Leaderboard">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
         <span class="pill-btn-label">Leaderboard</span>
@@ -92,6 +99,16 @@
         <li><strong>Hold it</strong>Get the most votes and the turf is yours.</li>
       </ol>
 
+      <!-- Who made this. The whole card opens the About window. -->
+      <button class="creator-card" type="button" data-open-about>
+        <img src="/assets/about/bryan-hurst.jpg" width="56" height="56" alt="" loading="lazy" />
+        <span class="creator-card-text">
+          <strong>Made by Bryan Hurst</strong>
+          <span>Professional dancer turned developer from Goose Creek, SC.</span>
+        </span>
+        <span class="creator-card-more">Meet the creator</span>
+      </button>
+
       <h3 class="display-subtitle landing-shots-title">Turf to take</h3>
       <ul id="landing-shots" class="card-grid"></ul>
     </section>
@@ -100,10 +117,7 @@
       <div class="feed-head">
         <div class="feed-title-row">
           <h2 id="feed-title" class="display-title">Explore turf</h2>
-          <div class="feed-title-side">
-            <span id="feed-count" class="mono-label mono-label--dim"></span>
-            <button class="link-btn" type="button" data-open-about>About</button>
-          </div>
+          <span id="feed-count" class="mono-label mono-label--dim"></span>
         </div>
         <!-- Filter chips. feed.js fills these in, including one per city. -->
         <div class="chips-scroller">
@@ -123,6 +137,15 @@
       </p>
       <p id="feed-status" class="feed-status" role="status"></p>
       <ul id="feed-list" class="card-grid"></ul>
+      <!-- Who made this. The whole card opens the About window. -->
+      <button class="creator-card" type="button" data-open-about>
+        <img src="/assets/about/bryan-hurst.jpg" width="56" height="56" alt="" loading="lazy" />
+        <span class="creator-card-text">
+          <strong>Made by Bryan Hurst</strong>
+          <span>Professional dancer turned developer from Goose Creek, SC.</span>
+        </span>
+        <span class="creator-card-more">Meet the creator</span>
+      </button>
     </section>
 
     <div id="map-wrap">
@@ -296,7 +319,7 @@
         </div>
       </div>
       <div class="about-text">
-        <p>I'm a self-taught developer from Goose Creek, SC. Before I wrote code, I battled as a dancer, toured as a performer, and spent 13 years working on diesel trucks.</p>
+        <p>I'm a self-taught developer from Goose Creek, SC. I started out as a musician and producer, then battled as a dancer, toured as a performer, and spent 13 years working on diesel trucks.</p>
         <p>Vantage brings the battle mindset to photography. Pick a spot, take your best shot, and hold your turf until someone beats it. In the game, I'm Senpai_Bry.</p>
       </div>
       <ul class="about-links">
@@ -389,5 +412,6 @@
   <script src="/js/profile.js"></script>
   <script src="/js/about.js"></script>
   <script src="/js/landing.js"></script>
+  <script src="/js/home.js"></script>
 </body>
 </html>
