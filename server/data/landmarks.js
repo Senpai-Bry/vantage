@@ -1023,7 +1023,7 @@ const LANDMARKS = [
   {
     id: "hanahan-amphitheater",
     name: "Hanahan Amphitheater",
-    city: "Goose Creek",
+    city: "Hanahan",
     coords: [32.93319, -80.02519],
     description:
       "A lakeside stage and park in Hanahan with a walking trail and a " +
