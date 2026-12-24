@@ -1034,6 +1034,145 @@ const LANDMARKS = [
       "Capture the walking trail along the water.",
     ],
   },
+  {
+    id: "otranto-plantation-marker",
+    name: "Otranto Plantation Marker",
+    city: "Hanahan",
+    coords: [32.965, -80.0419], // on Otranto Blvd, from HMDB
+    description:
+      "The historical marker for Otranto Plantation, once home to Alexander " +
+      "Garden, the botanist the gardenia is named after. The homes nearby " +
+      "are private, so shoot from the street.",
+    challenges: [
+      "Frame the marker with the trees behind it.",
+      "Find a flower or leaf that Alexander Garden would have stopped for.",
+      "Capture the light coming through the trees on Otranto Boulevard.",
+    ],
+  },
+  {
+    id: "otranto-road-library",
+    name: "Otranto Road Library",
+    city: "North Charleston",
+    coords: [32.96386, -80.04781], // 2261 Otranto Rd
+    description:
+      "The Charleston County Public Library branch on Otranto Road.",
+    challenges: [
+      "Frame the front entrance.",
+      "Shoot a book with the library behind it.",
+      "Find strong lines or shadows on the building.",
+    ],
+  },
+  {
+    id: "otranto-plaza",
+    name: "Otranto Plaza",
+    city: "North Charleston",
+    coords: [32.96804, -80.04338], // 8780 Rivers Ave
+    description:
+      "A busy neighborhood shopping center on Rivers Avenue, full of small " +
+      "local businesses.",
+    challenges: [
+      "Capture the storefront signs lit up after dark.",
+      "Show the rush of Rivers Avenue with motion blur.",
+      "Find the most colorful corner of the plaza.",
+    ],
+  },
+  {
+    id: "hanahan-neighborhood-park",
+    name: "Neighborhood Park",
+    city: "Hanahan",
+    coords: [32.96039, -80.03183], // from Google Maps
+    description:
+      "A small, quiet park on the Goose Creek Reservoir with a gazebo, porch " +
+      "swings and a playground.",
+    challenges: [
+      "Shoot the reservoir with the gazebo in frame.",
+      "Capture a reflection on the water.",
+      "Make an empty swing tell a story.",
+    ],
+  },
+  {
+    id: "roma-road-park",
+    name: "Roma Road Park",
+    city: "Hanahan",
+    coords: [32.95218, -80.03511], // from Google Maps
+    description:
+      "A neighborhood park in Hanahan with a playground and a covered " +
+      "pavilion, with water close by.",
+    challenges: [
+      "Use the pavilion to frame your shot.",
+      "Shoot the playground from a low angle.",
+      "Capture the water near the park.",
+    ],
+  },
+  {
+    id: "northwoods-park",
+    name: "Northwoods Park",
+    city: "North Charleston",
+    coords: [32.95688, -80.05909], // 8348 Greenridge Rd
+    description:
+      "A city park on Greenridge Road with a fishing pond, ball fields, a " +
+      "butterfly garden and a community center.",
+    challenges: [
+      "Capture a reflection in the pond.",
+      "Get a close-up in the butterfly garden.",
+      "Shoot the ball fields at golden hour.",
+    ],
+  },
+  {
+    id: "northwood-baptist-church",
+    name: "Northwood Baptist Church",
+    city: "North Charleston",
+    coords: [32.95414, -80.0478], // 2200 Greenridge Rd
+    description:
+      "A large church on Greenridge Road. Be respectful, especially during " +
+      "services.",
+    challenges: [
+      "Frame the church against the sky.",
+      "Find symmetry in the architecture.",
+      "Shoot the building in early morning light.",
+    ],
+  },
+  {
+    id: "promenade-at-northwoods",
+    name: "The Promenade at Northwoods",
+    city: "North Charleston",
+    coords: [32.94796, -80.03873], // 7800 Rivers Ave
+    description:
+      "An open-air shopping center on Rivers Avenue, across from Northwoods " +
+      "Mall.",
+    challenges: [
+      "Turn a row of storefronts into leading lines.",
+      "Capture the parking lot lights at blue hour.",
+      "Find a reflection in a shop window.",
+    ],
+  },
+  {
+    id: "northwoods-mall",
+    name: "Northwoods Mall",
+    city: "North Charleston",
+    coords: [32.94461, -80.04432], // 2150 Northwoods Blvd
+    description:
+      "North Charleston's big indoor mall, just off Rivers Avenue.",
+    challenges: [
+      "Frame one of the main entrances from outside.",
+      "Show the scale of the mall with a person in the shot.",
+      "Capture the mall lights after sunset.",
+    ],
+  },
+  {
+    id: "carolina-ice-palace",
+    name: "Carolina Ice Palace",
+    city: "North Charleston",
+    coords: [32.94016, -80.04851], // 7665 Northwoods Blvd
+    description:
+      "Two indoor ice rinks on Northwoods Boulevard, home to skating and " +
+      "hockey in the Lowcountry.",
+    challenges: [
+      "Capture the building's sign.",
+      "Show something icy in the Lowcountry heat.",
+      "Get skates or hockey gear in frame.",
+    ],
+  },
 ];
 
 module.exports = LANDMARKS;

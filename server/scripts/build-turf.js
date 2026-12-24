@@ -236,6 +236,23 @@ function toFaces(lines) {
   return polygonizer.getPolygons().toArray();
 }
 
+// Shrinks a shape, then grows it back, so anything thinner than MIN_WIDTH_M
+// disappears. Once in a while the geometry library trips over its own
+// rounding and crashes on a certain width; a width a few centimeters
+// different gets past it, so try a few before giving up.
+function trimSlivers(shape) {
+  let lastError;
+  for (const nudge of [0, 0.05, -0.05, 0.25, -0.25, 1, -1]) {
+    const half = MIN_WIDTH_M / 2 + nudge;
+    try {
+      return shape.buffer(-half, 4).buffer(half, 4);
+    } catch (err) {
+      lastError = err;
+    }
+  }
+  throw lastError;
+}
+
 function buildZone(landmark, osm) {
   const [lx, ly] = toXY(landmark.coords);
   const landmarkPoint = factory.createPoint(new jsts.geom.Coordinate(lx, ly));
@@ -393,7 +410,7 @@ function buildZone(landmark, osm) {
   if (!zone) throw new Error("the zone came out empty");
   // Shrink then re-grow by half the minimum width: anything thinner than
   // that disappears, everything else comes back to its original edges.
-  const opened = mainOutline(zone.buffer(-MIN_WIDTH_M / 2, 4).buffer(MIN_WIDTH_M / 2, 4), landmarkPoint);
+  const opened = mainOutline(trimSlivers(zone), landmarkPoint);
   if (opened && opened.getArea() > zone.getArea() * 0.5) zone = opened;
   zone = TopologyPreservingSimplifier.simplify(zone, SIMPLIFY_M);
 
