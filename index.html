@@ -73,6 +73,29 @@
        On a computer they sit side by side; on a phone or tablet you see
        one at a time and flip between them with the List/Map button. -->
   <main id="explore">
+    <!-- The welcome screen. Logged-out visitors see this in the feed's place,
+         right beside the live map. js/landing.js shows and hides it. -->
+    <section id="landing" aria-labelledby="landing-title">
+      <div class="landing-intro">
+        <p class="mono-label">A photo turf game for your city</p>
+        <h2 id="landing-title" class="landing-title">Shoot the best photo. Take the turf.</h2>
+        <p class="landing-lead">Every spot on the map has a photo challenge. The photo with the most votes holds that turf until someone beats it.</p>
+        <div class="landing-actions">
+          <button id="landing-signup" class="primary-btn" type="button">Sign up</button>
+          <button id="landing-explore" class="outline-btn" type="button">Just looking around</button>
+        </div>
+      </div>
+
+      <ol class="landing-steps">
+        <li><strong>Go there</strong>Pick a zone on the map and show up in person.</li>
+        <li><strong>Shoot it</strong>Answer that zone's current photo challenge.</li>
+        <li><strong>Hold it</strong>Get the most votes and the turf is yours.</li>
+      </ol>
+
+      <h3 class="display-subtitle landing-shots-title">Turf to take</h3>
+      <ul id="landing-shots" class="card-grid"></ul>
+    </section>
+
     <section id="feed" aria-labelledby="feed-title">
       <div class="feed-head">
         <div class="feed-title-row">
@@ -365,5 +388,6 @@
   <script src="/js/leaderboard.js"></script>
   <script src="/js/profile.js"></script>
   <script src="/js/about.js"></script>
+  <script src="/js/landing.js"></script>
 </body>
 </html>
