@@ -24,6 +24,8 @@
 //               `name`
 //   photo       a specific Wikimedia Commons file to use instead, e.g.
 //               "File:Some photo.jpg" — handy if the automatic pick is bad
+//               Set it to false for no photo at all: the card says "No shots
+//               yet" until a player shoots the zone
 //
 // A note on accuracy: coordinates below come from a few different sources —
 // Wikipedia infobox coordinates and the National Register of Historic
@@ -254,6 +256,7 @@ const LANDMARKS = [
     id: "park-circle",
     name: "Park Circle",
     city: "North Charleston",
+    photo: false, // the closest Wikimedia photo is of something else
     coords: [32.8812859, -79.9850877], // verified via topographic map data
     description:
       "The literal traffic circle at the heart of North Charleston's " +
@@ -269,6 +272,7 @@ const LANDMARKS = [
     id: "chicora-graded-school",
     name: "Chicora Graded School",
     city: "North Charleston",
+    photo: false, // the closest Wikimedia photo is of something else
     coords: [32.85583, -79.96889], // NRHP-listed, 1912 Success St
     description:
       "A historic schoolhouse on Success Street, listed on the " +
@@ -435,6 +439,7 @@ const LANDMARKS = [
     id: "pierce-park",
     name: "Pierce Park",
     city: "Daniel Island",
+    photo: false, // the closest Wikimedia photo is of something else
     coords: [32.8468855, -79.9048625], // approximate — geocoded from a nearby Pierce St address
     description:
       "A neighborhood park and pool overlooking the Wando River, " +
@@ -1024,6 +1029,7 @@ const LANDMARKS = [
     id: "hanahan-amphitheater",
     name: "Hanahan Amphitheater",
     city: "Hanahan",
+    photo: false, // the closest Wikimedia photo is of something else
     coords: [32.93319, -80.02519],
     description:
       "A lakeside stage and park in Hanahan with a walking trail and a " +
@@ -1038,6 +1044,7 @@ const LANDMARKS = [
     id: "otranto-plantation-marker",
     name: "Otranto Plantation Marker",
     city: "Hanahan",
+    photo: false, // the closest Wikimedia photo is of something else
     coords: [32.965, -80.0419], // on Otranto Blvd, from HMDB
     description:
       "The historical marker for Otranto Plantation, once home to Alexander " +
@@ -1053,6 +1060,7 @@ const LANDMARKS = [
     id: "otranto-road-library",
     name: "Otranto Road Library",
     city: "North Charleston",
+    photo: false, // the closest Wikimedia photo is of something else
     coords: [32.96386, -80.04781], // 2261 Otranto Rd
     description:
       "The Charleston County Public Library branch on Otranto Road.",
@@ -1066,6 +1074,7 @@ const LANDMARKS = [
     id: "otranto-plaza",
     name: "Otranto Plaza",
     city: "North Charleston",
+    photo: false, // the closest Wikimedia photo is of something else
     coords: [32.96804, -80.04338], // 8780 Rivers Ave
     description:
       "A busy neighborhood shopping center on Rivers Avenue, full of small " +
@@ -1108,6 +1117,7 @@ const LANDMARKS = [
     id: "northwoods-park",
     name: "Northwoods Park",
     city: "North Charleston",
+    photo: false, // the closest Wikimedia photo is of something else
     coords: [32.95688, -80.05909], // 8348 Greenridge Rd
     description:
       "A city park on Greenridge Road with a fishing pond, ball fields, a " +

@@ -204,6 +204,13 @@ async function main() {
   let failed = 0;
   for (const [i, landmark] of targets.entries()) {
     const label = `[${i + 1}/${targets.length}] ${landmark.name}`;
+    // `photo: false` in landmarks.js means "never use a Wikimedia photo here".
+    if (landmark.photo === false) {
+      delete photos[landmark.id];
+      fs.writeFileSync(OUT_FILE, JSON.stringify(photos, null, 2) + "\n");
+      console.log(`${label} — set to no photo, skipping`);
+      continue;
+    }
     if (!only && !refreshAll && photos[landmark.id]) {
       console.log(`${label} — already has a photo, skipping`);
       continue;
